@@ -1,0 +1,13 @@
+resources:
+  pipelines:
+    pipeline_pipeline_demo:
+      name: pipeline_demo
+      libraries:
+        - glob:
+            include: ../../src/pipelines/pipeline_demo/transformations/**
+      schema: bronze
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: ../../src/pipelines/pipeline_demo
